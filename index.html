@@ -1,21 +1,311 @@
+
 <!doctype html>
 <html lang="id">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#142635"><meta name="description" content="Clovection Hub — Your Production, Connected. Temukan mitra manufaktur dan kelola kebutuhan produksi dalam satu platform."><title>Clovection Hub — Your Production, Connected.</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#142635">
+<meta name="description" content="Clovection Hub — Your Production, Connected. Temukan mitra manufaktur dan kelola kebutuhan produksi dalam satu platform.">
+<title>Clovection Hub — Your Production, Connected.</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-<div class="announcement">A better way to make things. <span>Discover trusted manufacturing partners with Clovection.</span></div>
-<header class="header"><a class="brand" href="#home"><span class="brand-mark">C</span><span>CLOVECTION<small>H U B</small></span></a><nav id="nav"><a href="#explore">Explore Products</a><a href="#manufacturers">Manufacturers</a><a href="#how">How It Works</a><a href="#about">About</a></nav><div class="head-actions"><button class="btn btn-quiet" data-action="login">Log in</button><button class="btn btn-dark" data-action="register">Join Clovection <span>↗</span></button></div><button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button></header>
+
+<div class="announcement">
+A better way to make things.
+<span>Discover trusted manufacturing partners with Clovection.</span>
+</div>
+
+<header class="header">
+<a class="brand" href="#home">
+<span class="brand-mark">C</span>
+<span>CLOVECTION<small>H U B</small></span>
+</a>
+
+<nav id="nav">
+<a href="#explore">Explore Products</a>
+<a href="#manufacturers">Manufacturers</a>
+<a href="#how">How It Works</a>
+<a href="#about">About</a>
+</nav>
+
+<div class="head-actions">
+<button class="btn btn-quiet" data-action="login">Log in</button>
+<button class="btn btn-dark" data-action="register">Join Clovection <span>↗</span></button>
+</div>
+
+<button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+</header>
+
 <main>
-<section class="hero" id="home"><div class="hero-copy"><div class="eyebrow"><i></i> DIGITAL MANUFACTURING MARKETPLACE</div><h1>Manufacturing<br><em>Made Simple.</em></h1><p class="hero-lead">Discover trusted manufacturers, source custom products, and manage your production journey in one connected platform.</p><div class="hero-ctas"><a class="btn btn-light" href="#explore">Explore Products <span>↗</span></a><button class="btn btn-outline-light" data-action="vendor">Become a Manufacturer</button></div><div class="hero-proof"><div class="avatar-stack"><b>R</b><b>A</b><b>M</b><b>+</b></div><span><strong>Built for makers & businesses</strong><small>From first idea to finished product.</small></span></div></div><div class="hero-art"><div class="hero-grid"></div><div class="hero-label label-top">PRODUCTION / 001</div><div class="hero-product"><div class="shirt"><div class="shirt-neck"></div><span>YOUR<br>BRAND.</span></div><div class="product-caption"><b>Made to your standard.</b><small>Apparel · Uniform · Merchandise</small></div></div><div class="hero-label label-bottom">IDEA → PRODUCTION → DELIVERY</div><div class="orb orb-one"></div><div class="orb orb-two"></div></div></section>
-<section class="trust-strip"><span>ONE PLATFORM. EVERY PRODUCTION NEED.</span><div>APPAREL <i>·</i> GARMENT <i>·</i> MERCHANDISE <i>·</i> CUSTOM PRODUCTION</div></section>
-<section class="section" id="explore"><div class="section-heading"><div><div class="eyebrow dark-eye">THE MARKETPLACE</div><h2>Find what you need.<br><em>Make it happen.</em></h2></div><p>Browse production-ready products or connect with a manufacturer for a custom project.</p></div><div class="searchbar"><span>⌕</span><input id="searchInput" placeholder="Search apparel, uniforms, merchandise..."/><select id="categoryFilter"><option value="all">All categories</option><option value="Apparel">Apparel</option><option value="Uniform">Garment & Uniform</option><option value="Merchandise">Merchandise</option></select><button class="btn btn-dark" id="searchBtn">Search</button></div><div class="category-row"><button class="chip active" data-cat="all">All products</button><button class="chip" data-cat="Apparel">Apparel</button><button class="chip" data-cat="Uniform">Garment & Uniform</button><button class="chip" data-cat="Merchandise">Merchandise</button><span class="result-count" id="resultCount">Showing 6 products</span></div><div class="product-grid" id="productGrid"></div><div class="center"><button class="btn btn-outline-dark" id="showAll">Explore all products <span>↗</span></button></div></section>
-<section class="dark-section" id="manufacturers"><div class="section-heading inverse"><div><div class="eyebrow">OUR MANUFACTURING NETWORK</div><h2>Good work starts<br>with the <em>right partner.</em></h2></div><p>Connect with capable production partners, review their expertise, and choose with confidence.</p></div><div class="vendor-grid"><article class="vendor-card"><div class="vendor-cover cover-one"><span>APPAREL SPECIALIST</span><div class="cover-shape">01</div></div><div class="vendor-info"><div class="vendor-title"><div><h3>Ruang Jahit Studio</h3><p>Apparel & custom clothing</p></div><span class="verified">✓ Verified</span></div><div class="vendor-meta"><span>⌖ Bandung, Jawa Barat</span><span>★ 4.9 <small>(28)</small></span></div><div class="vendor-foot"><span>Capacity <b>5,000 pcs/mo</b></span><button data-vendor="Ruang Jahit Studio">View profile ↗</button></div></div></article><article class="vendor-card"><div class="vendor-cover cover-two"><span>UNIFORM PRODUCTION</span><div class="cover-shape">02</div></div><div class="vendor-info"><div class="vendor-title"><div><h3>Prima Garment Works</h3><p>Uniform & workwear</p></div><span class="verified">✓ Verified</span></div><div class="vendor-meta"><span>⌖ Jakarta, DKI Jakarta</span><span>★ 4.8 <small>(19)</small></span></div><div class="vendor-foot"><span>Capacity <b>8,000 pcs/mo</b></span><button data-vendor="Prima Garment Works">View profile ↗</button></div></div></article><article class="vendor-card"><div class="vendor-cover cover-three"><span>MERCHANDISE MAKER</span><div class="cover-shape">03</div></div><div class="vendor-info"><div class="vendor-title"><div><h3>Forma Merchandise</h3><p>Promotional merchandise</p></div><span class="verified">✓ Verified</span></div><div class="vendor-meta"><span>⌖ Yogyakarta, DIY</span><span>★ 4.9 <small>(34)</small></span></div><div class="vendor-foot"><span>Capacity <b>10,000 pcs/mo</b></span><button data-vendor="Forma Merchandise">View profile ↗</button></div></div></article></div></section>
-<section class="how-section section" id="how"><div class="eyebrow dark-eye">HOW IT WORKS</div><div class="section-heading"><h2>From idea to delivery.<br><em>One connected journey.</em></h2><p>Whether you have a ready design or an early idea, Clovection helps move your production forward.</p></div><div class="steps"><article><span>01</span><div class="step-icon">⌕</div><h3>Discover</h3><p>Explore products and verified manufacturers that match your needs.</p></article><article><span>02</span><div class="step-icon">↗</div><h3>Request & compare</h3><p>Share your specifications, receive quotations, and compare offers.</p></article><article><span>03</span><div class="step-icon">▤</div><h3>Produce</h3><p>Confirm your order and follow production progress in one place.</p></article><article><span>04</span><div class="step-icon">✓</div><h3>Receive</h3><p>Complete your order, review the partner, and plan what’s next.</p></article></div></section>
-<section class="cta-section" id="about"><div><div class="eyebrow">LET’S BUILD SOMETHING</div><h2>Your next production<br>partner is <em>closer.</em></h2><p>Bring your ideas to life with a manufacturing network built to move business forward.</p></div><div class="cta-actions"><button class="btn btn-light" data-action="register">Start as a Buyer ↗</button><button class="btn btn-outline-light" data-action="vendor">Join as a Manufacturer ↗</button></div></section>
+
+<section class="hero" id="home">
+<div class="hero-copy">
+<div class="eyebrow"><i></i> DIGITAL MANUFACTURING MARKETPLACE</div>
+<h1>Manufacturing<br><em>Made Simple.</em></h1>
+<p class="hero-lead">Discover trusted manufacturers, source custom products, and manage your production journey in one connected platform.</p>
+
+<div class="hero-ctas">
+<a class="btn btn-light" href="#explore">Explore Products <span>↗</span></a>
+<button class="btn btn-outline-light" data-action="vendor">Become a Manufacturer</button>
+</div>
+
+<div class="hero-proof">
+<div class="avatar-stack"><b>R</b><b>A</b><b>M</b><b>+</b></div>
+<span>
+<strong>Built for makers & businesses</strong>
+<small>From first idea to finished product.</small>
+</span>
+</div>
+</div>
+
+<div class="hero-art">
+<div class="hero-grid"></div>
+<div class="hero-label label-top">PRODUCTION / 001</div>
+<div class="hero-product">
+<div class="shirt">
+<div class="shirt-neck"></div>
+<span>YOUR<br>BRAND.</span>
+</div>
+<div class="product-caption">
+<b>Made to your standard.</b>
+<small>Apparel · Uniform · Merchandise</small>
+</div>
+</div>
+<div class="hero-label label-bottom">IDEA → PRODUCTION → DELIVERY</div>
+<div class="orb orb-one"></div>
+<div class="orb orb-two"></div>
+</div>
+</section>
+
+<section class="trust-strip">
+<span>ONE PLATFORM. EVERY PRODUCTION NEED.</span>
+<div>APPAREL <i>·</i> GARMENT <i>·</i> MERCHANDISE <i>·</i> CUSTOM PRODUCTION</div>
+</section>
+
+<section class="section" id="explore">
+<div class="section-heading">
+<div>
+<div class="eyebrow dark-eye">THE MARKETPLACE</div>
+<h2>Find what you need.<br><em>Make it happen.</em></h2>
+</div>
+<p>Browse production-ready products or connect with a manufacturer for a custom project.</p>
+</div>
+
+<div class="searchbar">
+<span>⌕</span>
+<input id="searchInput" placeholder="Search apparel, uniforms, merchandise..."/>
+<select id="categoryFilter">
+<option value="all">All categories</option>
+<option value="Apparel">Apparel</option>
+<option value="Uniform">Garment & Uniform</option>
+<option value="Merchandise">Merchandise</option>
+</select>
+<button class="btn btn-dark" id="searchBtn">Search</button>
+</div>
+
+<div class="category-row">
+<button class="chip active" data-cat="all">All products</button>
+<button class="chip" data-cat="Apparel">Apparel</button>
+<button class="chip" data-cat="Uniform">Garment & Uniform</button>
+<button class="chip" data-cat="Merchandise">Merchandise</button>
+<span class="result-count" id="resultCount">Showing 6 products</span>
+</div>
+
+<div class="product-grid" id="productGrid"></div>
+
+<div class="center">
+<button class="btn btn-outline-dark" id="showAll">Explore all products <span>↗</span></button>
+</div>
+</section>
+
+<section class="dark-section" id="manufacturers">
+<div class="section-heading inverse">
+<div>
+<div class="eyebrow">OUR MANUFACTURING NETWORK</div>
+<h2>Good work starts<br>with the <em>right partner.</em></h2>
+</div>
+<p>Connect with capable production partners, review their expertise, and choose with confidence.</p>
+</div>
+
+<div class="vendor-grid">
+
+<article class="vendor-card">
+<div class="vendor-cover cover-one">
+<span>APPAREL SPECIALIST</span>
+<div class="cover-shape">01</div>
+</div>
+<div class="vendor-info">
+<div class="vendor-title">
+<div>
+<h3>Ruang Jahit Studio</h3>
+<p>Apparel & custom clothing</p>
+</div>
+<span class="verified">✓ Verified</span>
+</div>
+<div class="vendor-meta">
+<span>⌖ Bandung, Jawa Barat</span>
+<span>★ 4.9 <small>(28)</small></span>
+</div>
+<div class="vendor-foot">
+<span>Capacity <b>5,000 pcs/mo</b></span>
+<button data-vendor="Ruang Jahit Studio">View profile ↗</button>
+</div>
+</div>
+</article>
+
+<article class="vendor-card">
+<div class="vendor-cover cover-two">
+<span>UNIFORM PRODUCTION</span>
+<div class="cover-shape">02</div>
+</div>
+<div class="vendor-info">
+<div class="vendor-title">
+<div>
+<h3>Prima Garment Works</h3>
+<p>Uniform & workwear</p>
+</div>
+<span class="verified">✓ Verified</span>
+</div>
+<div class="vendor-meta">
+<span>⌖ Jakarta, DKI Jakarta</span>
+<span>★ 4.8 <small>(19)</small></span>
+</div>
+<div class="vendor-foot">
+<span>Capacity <b>8,000 pcs/mo</b></span>
+<button data-vendor="Prima Garment Works">View profile ↗</button>
+</div>
+</div>
+</article>
+
+<article class="vendor-card">
+<div class="vendor-cover cover-three">
+<span>MERCHANDISE MAKER</span>
+<div class="cover-shape">03</div>
+</div>
+<div class="vendor-info">
+<div class="vendor-title">
+<div>
+<h3>Forma Merchandise</h3>
+<p>Promotional merchandise</p>
+</div>
+<span class="verified">✓ Verified</span>
+</div>
+<div class="vendor-meta">
+<span>⌖ Yogyakarta, DIY</span>
+<span>★ 4.9 <small>(34)</small></span>
+</div>
+<div class="vendor-foot">
+<span>Capacity <b>10,000 pcs/mo</b></span>
+<button data-vendor="Forma Merchandise">View profile ↗</button>
+</div>
+</div>
+</article>
+
+</div>
+</section>
+
+<section class="how-section section" id="how">
+<div class="eyebrow dark-eye">HOW IT WORKS</div>
+
+<div class="section-heading">
+<h2>From idea to delivery.<br><em>One connected journey.</em></h2>
+<p>Whether you have a ready design or an early idea, Clovection helps move your production forward.</p>
+</div>
+
+<div class="steps">
+<article>
+<span>01</span>
+<div class="step-icon">⌕</div>
+<h3>Discover</h3>
+<p>Explore products and verified manufacturers that match your needs.</p>
+</article>
+
+<article>
+<span>02</span>
+<div class="step-icon">↗</div>
+<h3>Request & compare</h3>
+<p>Share your specifications, receive quotations, and compare offers.</p>
+</article>
+
+<article>
+<span>03</span>
+<div class="step-icon">▤</div>
+<h3>Produce</h3>
+<p>Confirm your order and follow production progress in one place.</p>
+</article>
+
+<article>
+<span>04</span>
+<div class="step-icon">✓</div>
+<h3>Receive</h3>
+<p>Complete your order, review the partner, and plan what’s next.</p>
+</article>
+</div>
+</section>
+
+<section class="cta-section" id="about">
+<div>
+<div class="eyebrow">LET’S BUILD SOMETHING</div>
+<h2>Your next production<br>partner is <em>closer.</em></h2>
+<p>Bring your ideas to life with a manufacturing network built to move business forward.</p>
+</div>
+
+<div class="cta-actions">
+<button class="btn btn-light" data-action="register">Start as a Buyer ↗</button>
+<button class="btn btn-outline-light" data-action="vendor">Join as a Manufacturer ↗</button>
+</div>
+</section>
+
 </main>
-<footer><a class="brand footer-brand" href="#home"><span class="brand-mark">C</span><span>CLOVECTION<small>H U B</small></span></a><p>Your Production, Connected.</p><div>© 2026 Clovection Hub. Concept MVP preview.</div></footer>
-<div class="modal-backdrop" id="modal"><div class="modal"><button class="modal-close" id="closeModal">×</button><div class="eyebrow dark-eye">WELCOME TO CLOVECTION</div><h2 id="modalTitle">Create your account</h2><p id="modalDesc">Choose how you want to use Clovection Hub.</p><div id="modalBody"><button class="role-option" data-role="customer"><b>I'm a production buyer</b><span>Find products, request quotations, and manage orders. →</span></button><button class="role-option" data-role="vendor"><b>I'm a manufacturer</b><span>Showcase your capabilities and receive production requests. →</span></button></div><div class="modal-note">This is an interactive frontend preview. Account and transaction services will be connected in the next build phase.</div></div></div>
-<div class="toast" id="toast"></div><script src="app.js"></script>
-</body></html>
+
+<footer>
+<a class="brand footer-brand" href="#home">
+<span class="brand-mark">C</span>
+<span>CLOVECTION<small>H U B</small></span>
+</a>
+<p>Your Production, Connected.</p>
+<div>© 2026 Clovection Hub. Your Production, Connected.</div>
+</footer>
+
+<div class="modal-backdrop" id="modal">
+<div class="modal">
+<button class="modal-close" id="closeModal">×</button>
+<div class="eyebrow dark-eye">WELCOME TO CLOVECTION</div>
+<h2 id="modalTitle">Create your account</h2>
+<p id="modalDesc">Choose how you want to use Clovection Hub.</p>
+
+<div id="modalBody">
+<button class="role-option" data-role="customer">
+<b>I'm a production buyer</b>
+<span>Find products, request quotations, and manage orders. →</span>
+</button>
+
+<button class="role-option" data-role="vendor">
+<b>I'm a manufacturer</b>
+<span>Showcase your capabilities and receive production requests. →</span>
+</button>
+</div>
+
+<div class="modal-note">
+Create your account to access the Clovection Hub platform.
+Vendor accounts are subject to verification before publication.
+</div>
+</div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<!-- SUPABASE CONNECTION -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+<script src="auth.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
